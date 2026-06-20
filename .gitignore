@@ -1,12 +1,12 @@
-# UnrealEngine .gitignore
-# Các thư mục thường xuyên thay đổi và sinh ra trong quá trình build
+# Unreal Engine
 Binaries/
 Build/
 DerivedDataCache/
 Intermediate/
 Saved/
+*.log
 
-# Ignore Visual Studio / Editor files
+# Visual Studio
 .vs/
 *.sln
 *.suo
@@ -14,13 +14,17 @@ Saved/
 *.sdf
 *.VC.db
 *.VC.opendb
+*.user
+*.userosscache
+*.aps
 
-# Ignore VS Code files
+# Rider & VS Code
+.idea/
 .vscode/
 
-# Ignore Rider files
-.idea/
-
-# Ignore OS-specific files
+# OS-specific
 .DS_Store
 Thumbs.db
+
+# Cấu hình cá nhân
+Config/Saved/
